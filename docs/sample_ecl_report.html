@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><title>IFRS 9 Expected Credit Loss (ECL) Report</title>
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:linear-gradient(135deg,#fdfaf5,#fff4e6,#fae8d0);color:#3d2b1f;margin:0;padding:32px;}
+.wrap{max-width:960px;margin:0 auto;background:#fffcf8;border:1px solid #efd8c2;border-radius:18px;padding:32px;}
+h1{color:#7c2d12;margin-top:0;} h2{color:#9a3412;border-bottom:1px solid #efd8c2;padding-bottom:6px;}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0;}
+.kpi{background:#fff7ed;border:1px solid #fed7aa;border-radius:12px;padding:14px;}
+.kpi .lbl{font-size:12px;color:#7c2d12;text-transform:uppercase;} .kpi .val{font-size:21px;font-weight:700;color:#c2410c;margin-top:4px;}
+.memo{background:#fef3c7;border-left:4px solid #c2410c;padding:14px 18px;border-radius:8px;margin:16px 0;}
+table{width:100%;border-collapse:collapse;margin-top:12px;} th,td{padding:9px 12px;border-bottom:1px solid #f3e2cf;text-align:left;} th{background:#fff4e6;color:#7c2d12;}
+</style></head><body><div class="wrap">
+<h1>IFRS 9 Expected Credit Loss (Stage 1/2/3) Provision Report</h1>
+<div class="kpis">
+  <div class="kpi"><div class="lbl">Total Portfolio EAD</div><div class="val">$1,450,000</div></div>
+  <div class="kpi"><div class="lbl">Weighted ECL Allowance</div><div class="val">$134,864</div></div>
+  <div class="kpi"><div class="lbl">Coverage Ratio</div><div class="val">9.30%</div></div>
+</div>
+<div class="memo"><strong>Audit Committee Memo (offline_fallback):</strong><br>Offline Deterministic IFRS 9 Audit Memo: Total portfolio EAD=$1,450,000 carries probability-weighted ECL=$134,864 (9.30% coverage). Stage breakdown — Stage 1: $4,297, Stage 2 (SICR): $29,091, Stage 3 (Impaired): $101,475.</div>
+<h2>ECL Allowance by IFRS 9 Stage</h2>
+<svg viewBox="0 0 720 176" width="100%" xmlns="http://www.w3.org/2000/svg"><rect width="720" height="176" rx="12" fill="#fffcf8" stroke="#efd8c2"/><text x="16" y="38" font-size="13" fill="#3d2b1f" font-weight="700">Stage 1 (12M)</text><rect x="175" y="24" width="17.4" height="22" rx="6" fill="#15803d"/><text x="200.4" y="39" font-size="12" fill="#7c2d12" font-weight="700">$4,297</text><text x="16" y="82" font-size="13" fill="#3d2b1f" font-weight="700">Stage 2 (Lifetime)</text><rect x="175" y="68" width="117.5" height="22" rx="6" fill="#ea580c"/><text x="300.5" y="83" font-size="12" fill="#7c2d12" font-weight="700">$29,091</text><text x="16" y="126" font-size="13" fill="#3d2b1f" font-weight="700">Stage 3 (Impaired)</text><rect x="175" y="112" width="410.0" height="22" rx="6" fill="#991b1b"/><text x="593.0" y="127" font-size="12" fill="#7c2d12" font-weight="700">$101,475</text></svg>
+<h2>Loan-Level Multi-Scenario ECL Schedule</h2>
+<table><thead><tr><th>Loan</th><th>Stage</th><th>EAD</th><th>Base ECL</th><th>Downside ECL</th><th>Weighted ECL</th><th>Coverage</th></tr></thead>
+<tbody><tr><td><strong>LN-101</strong></td><td>Stage 1</td><td>$500,000</td><td>$1,825</td><td>$3,252</td><td><strong>$2,134</strong></td><td>0.43%</td></tr><tr><td><strong>LN-102</strong></td><td>Stage 1</td><td>$350,000</td><td>$1,849</td><td>$3,296</td><td><strong>$2,163</strong></td><td>0.62%</td></tr><tr><td><strong>LN-103</strong></td><td>Stage 2</td><td>$420,000</td><td>$25,238</td><td>$43,358</td><td><strong>$29,091</strong></td><td>6.93%</td></tr><tr><td><strong>LN-104</strong></td><td>Stage 3</td><td>$180,000</td><td>$99,000</td><td>$113,850</td><td><strong>$101,475</strong></td><td>56.38%</td></tr></tbody></table>
+</div></body></html>

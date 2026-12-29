@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ifrs9-ecl-credit-loss-engine"
+version = "0.1.0"
+description = "IFRS 9 Expected Credit Loss (Stage 1/2/3 ECL) multi-scenario macro engine with PD/LGD/EAD discounting & local LM Studio memo"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Kai Teng (TurkeyKai)" }]
+
+[project.scripts]
+ifrs9-ecl-credit-loss-engine = "ifrs9_ecl.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
